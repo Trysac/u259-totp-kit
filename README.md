@@ -16,8 +16,10 @@ HOTP and TOTP per RFC 4226 and RFC 6238 with replay-safe verification, otpauth p
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-totp-kit
+pip install "git+https://github.com/Trysac/u259-totp-kit"
 ```
 
 ## Usage
